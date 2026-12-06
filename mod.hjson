@@ -1,6 +1,6 @@
 {
   name: newunits
-  displayName: New Content
+  displayName: New Content (JSON ARCHIVE)
   description:
     '''
     My first mod! It adds in a lot of new vanilla branches, but I'll leave you to finding out what those are.
@@ -10,9 +10,10 @@
     [red]This mod is very ambitious. And unfinished. New Content.
 
     [gold]As of Version 7x1x, the mod's custom and new music has been moved to Chaoticans-mindustry-modding-team/New-Content-Music.
+    [scarlet]rylid-umil/New-Content IS THE NEW JAVA PORT. DO NOT USE THIS VERSION.
     '''
   author: Rylid Umil & Aegires
-  subtitle: "Adds [yellow]new content[]."
+  subtitle: "Adds [yellow]new content[] OUTDATED."
   version: 8x3x0
   minGameVersion: 154
   repo: "Chaoticans-modding-teamm/New-Content"
